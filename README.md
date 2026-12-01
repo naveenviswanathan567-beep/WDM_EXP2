@@ -6,8 +6,8 @@ relations between variables in large databases. It can be described as analyzing
 in databases using different measures of interestingness. In market basket analysis association rules are used and they
 are also employed in many application areas including Web usage mining, intrusion detection and bioinformatics.
 Creation of Buying Table:
-NAME : NAVEEN V
-REG  NO : 212225240098
+### NAME : NAVEEN V
+### REG  NO : 212225240098
 
 ### Procedure:
 1) Open Start -> Programs -> Accessories -> Notepad
